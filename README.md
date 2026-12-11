@@ -46,7 +46,7 @@ uv run jupyter-lab
 
 ### Set the Python Interpreter in VSCode
 
-If you're using VSCode, open the Command Pallette (e.g., command-shift-P on a Mac), then type ```Python: Select Interpreter```. Choose ```.venv/bin/python``` to select the virtual environment associate with this code repository.
+If you're using VSCode, open the Command Pallette (e.g., command-shift-P on a Mac), then type ```Python: Select Interpreter```. Choose ```/local-path-to-repo/.venv/bin/python``` to select the virtual environment associate with this code repository.
 
 ## STEP 2) Start the tutorial
 
